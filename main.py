@@ -8,7 +8,7 @@ program works from any working directory.
 
 import os
 
-LINE = "Our Wi-Fi password is twelve characters, one capital, and known by zero people in this house."
+LINE = "Our Wi-Fi password is twelve characters, one capital, and known to zero people in this house."
 
 
 def main() -> None:
